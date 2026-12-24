@@ -1,0 +1,52 @@
+{
+  "agent": {
+    "agent": "Muse (AI agent)",
+    "builtByAgent": true,
+    "note": "Game code, scenery, HUD and screenshots were produced by an AI agent at the author's request; the author reviewed the result before submission. main.ts is the Node 22 hand-in program that copies game/ and screenshots/ to the output directory and writes dossier.json with vendor/makefun-game.ts, copied unchanged from the official make.fun kit."
+  },
+  "author": "曾通铭",
+  "bounty": "Make the best open world game",
+  "bountyUrl": "https://make.fun/bounty/best-open-world-game-20261224-0000",
+  "competition": "best-open-world-game-20261224-0000",
+  "controls": {
+    "attack": [
+      "Space",
+      "J",
+      "Click"
+    ],
+    "interact": "E",
+    "move": [
+      "W",
+      "A",
+      "S",
+      "D",
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight"
+    ],
+    "mute": "M",
+    "pause": "P",
+    "questLog": "Q",
+    "sprint": "Shift",
+    "start": "Enter"
+  },
+  "description": "A complete, original, offline open-world adventure in a single HTML file: one seamless 3400x2600 world (village, pine forest, meadow, lake and river, desert dunes, snowy Frostpeak), day/night cycle with weather, six NPCs with dialogue, four quests plus a Champion finale, sword combat against slimes, wolves and scorpions, discoverable landmarks, minimap with quest markers, procedural canvas art and WebAudio sound. No external assets, no network requests.",
+  "entry": "game/index.html",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "Avelia — Open Realms",
+  "runtime": {
+    "browser": "desktop browser (Chrome recommended)",
+    "build": "none — open game/index.html directly",
+    "node": ">=22 (only for tooling; the game itself needs no build step)",
+    "offline": true
+  },
+  "screenshots": [
+    "screenshots/01-village-quest.jpg",
+    "screenshots/02-lake-sunset.jpg",
+    "screenshots/03-combat.jpg",
+    "screenshots/04-dunes-brazier.jpg"
+  ],
+  "title": "Avelia — Open Realms"
+}
